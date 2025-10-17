@@ -1,0 +1,105 @@
+button {
+    display: block;
+    margin-bottom: 5px;
+    height: clamp(40px, 4vw, 42px);
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 0.4rem;
+    color: white;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    width: clamp(250px, 50vw, 300px);
+    gap: 8px;
+    justify-content: center;
+}
+
+body {
+    display: flex;
+    background-color: hsl(0, 0%, 8%);
+    justify-content: center;
+    align-items: center;
+    height: 150vh;
+    font-family: Inter;
+    padding-left: clamp(0.5rem, 2vw, 1rem);
+    padding-right: clamp(0.5rem, 2vw, 1rem);
+}
+
+p {
+    font-size: clamp(0.7rem, 1vw, 1rem);
+    color: white;
+    text-align: center;
+ 
+}
+
+h2 {
+    color: white;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    font-weight: 600;
+}
+
+.p2 {
+    padding-bottom: 0.5rem;
+}
+
+.main-container {
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    width: 370px;
+    height: 558px;
+    background-color: hsl(0, 0%, 12%);
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+   
+}
+
+
+.second-paragraph {
+    color: hsl(75, 94%, 57%);
+    font-size: 14px;
+    margin-top: 0.3rem;
+    font-weight: 600;
+}
+
+img {
+    width: 90px;
+    height: 90px;
+    border-radius: 150%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.div-1 {
+    justify-content: center;
+    align-items: center;
+    line-height: 0.5rem;
+}
+
+.div-2 {
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+.p3 {
+        font-size: clamp(0.6rem, 1vw, 1rem);
+}
+
+
